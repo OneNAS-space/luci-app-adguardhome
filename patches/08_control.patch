@@ -4,15 +4,15 @@ Date: Wed, 9 Dec 2026 17:57:03 +0800
 Subject: [PATCH] Add control script for AdGuardHome management
 
 ---
- root/usr/share/AdGuardHome/control.sh1 | 296 +++++++++++++++++++++++++
+ root/usr/share/AdGuardHome/control.sh | 296 +++++++++++++++++++++++++
  1 file changed, 296 insertions(+)
- create mode 100644 root/usr/share/AdGuardHome/control.sh1
+ create mode 100644 root/usr/share/AdGuardHome/control.sh
 
-diff --git a/root/usr/share/AdGuardHome/control.sh1 b/root/usr/share/AdGuardHome/control.sh1
+diff --git a/root/usr/share/AdGuardHome/control.sh b/root/usr/share/AdGuardHome/control.sh
 new file mode 100644
 index 0000000..2865635
 --- /dev/null
-+++ b/root/usr/share/AdGuardHome/control.sh1
++++ b/root/usr/share/AdGuardHome/control.sh
 @@ -0,0 +1,296 @@
 +#!/bin/sh
 +# /usr/share/AdGuardHome/control.sh
